@@ -1,0 +1,6 @@
+{
+  "name": "wild-darkness-e609",
+  "workers_dev": true,
+  "compatibility_date": "2026-12-30",
+  "assets": { "directory": "./public" }
+}
